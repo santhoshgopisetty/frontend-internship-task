@@ -110,6 +110,16 @@
       display: grid;
       place-items: center;
       font-size: 1.1rem;
+      overflow: hidden;
+    }
+
+    .nav-logo-icon img,
+    .footer-logo-icon img {
+      width: 86%;
+      height: 86%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
     }
 
     .nav-brand-text {
@@ -723,6 +733,7 @@
       display: grid;
       place-items: center;
       font-size: 1rem;
+      overflow: hidden;
     }
 
     .footer-logo-text {
